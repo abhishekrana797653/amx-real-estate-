@@ -1,6 +1,5 @@
 import { useEffect, type ReactNode } from "react";
 import { useLocation } from "react-router-dom";
-import { CurtainReveal } from "./CurtainReveal";
 import { CustomCursor } from "./CustomCursor";
 import { ScrollProgressBar } from "./ScrollProgressBar";
 import { Navbar } from "./Navbar";
@@ -22,7 +21,6 @@ export function Layout({
 
   return (
     <div className={`v13-root min-h-screen ${isHomePage ? "" : "pt-20 lg:pt-24"}`}>
-      <CurtainReveal />
       <CustomCursor />
       <ScrollProgressBar />
       <Navbar isHomePage={isHomePage} />

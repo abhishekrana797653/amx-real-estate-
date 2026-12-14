@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import { ArrowRight, MapPin } from "lucide-react";
 import { ANNOUNCEMENTS, MILESTONES } from "../data/navigation";
 import { Magnetic } from "../components/CustomCursor";
-import { PromoPopup } from "../components/PromoPopup";
 import {
   GoldRule,
   MilestoneCounter,
@@ -47,8 +46,6 @@ export function HomePage() {
 
   return (
     <>
-      <PromoPopup />
-
       {/* Sticky Fullscreen Architectural Cinema Hero */}
       <section
         className="relative h-screen min-h-[700px] overflow-hidden bg-[#0A4F3B]"
@@ -115,7 +112,7 @@ export function HomePage() {
                 </Reveal>
 
                 <h2 className="about-title">
-                  <SplitText text="The Gillco Group" />
+                  <SplitText text="The AMX Group" />
                 </h2>
 
                 <GoldRule

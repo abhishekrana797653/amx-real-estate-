@@ -2,6 +2,6 @@
   <rect x="4" y="10" width="50" height="52" stroke="#C4A265" stroke-width="1.6"/>
   <path d="M16 52V28C16 21.5 21.5 16 29 16C36.5 16 42 21.5 42 28V30H35V28C35 24.5 32.3 22 29 22C25.7 22 23 24.5 23 28V46H36V37H29V32H42V52H16Z" fill="#FFFFFF"/>
   <line x1="68" y1="18" x2="68" y2="54" stroke="#C4A265" stroke-width="1.2" stroke-opacity="0.7"/>
-  <text x="82" y="38" fill="#FFFFFF" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="500" letter-spacing="5">GILLCO</text>
+  <text x="82" y="38" fill="#FFFFFF" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="500" letter-spacing="5">AMX</text>
   <text x="84" y="54" fill="#C4A265" font-family="Outfit, sans-serif" font-size="10.5" font-weight="500" letter-spacing="5.5">GROUP</text>
 </svg>

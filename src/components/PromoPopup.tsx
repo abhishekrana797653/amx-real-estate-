@@ -53,7 +53,7 @@ export function PromoPopup() {
               Signature New Launch
             </span>
             <h3 className="font-display text-3xl text-[#0A0A0A] leading-tight mb-3">
-              Meraqui by Gillco
+              Meraqui by AMX Group
             </h3>
             <p className="text-sm text-[#4A4A4A] leading-relaxed mb-6">
               444 ultra-luxe 3 &amp; 4 BHK residences across 12 acres in Sector
