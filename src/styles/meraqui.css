@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap");
+
+.mrq-page {
+  --m-base: #fefefe;
+  --m-bone: #f3efe6;
+  --m-gold: #c69b57;
+  --m-bronze: #a68c6d;
+  --m-earth: #57534a;
+  --m-stone: #918b7d;
+  --m-ink: #3f3b33;
+  --m-quiet: #6c665b;
+  --m-gold-ink: #885e24;
+  --m-gold-deep: #a37530;
+  --m-gold-lift: #dcb87c;
+  --m-dark: #141311;
+  --phi: 1.618;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  font-family: "Jost", "Helvetica Neue", sans-serif;
+  background: var(--m-base);
+  color: var(--m-ink);
+  cursor: auto;
+}
+
+.mrq-page *,
+.mrq-page a,
+.mrq-page button {
+  cursor: auto;
+}
+
+.mrq-page a,
+.mrq-page button {
+  cursor: pointer;
+}
+
+.mrq-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 300;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
+
+.mrq-eyebrow {
+  font-family: "Jost", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--m-gold-ink);
+}
+
+.mrq-shell {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 4.75rem);
+}
+
+.mrq-band {
+  padding-block: clamp(5rem, 11vh, 9rem);
+}
+
+/* Entry Gate */
+.mrq-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #f5f0e6;
+  background-image:
+    radial-gradient(58% 44% at 50% 40%, rgba(220, 184, 124, 0.28), transparent 72%),
+    radial-gradient(70% 60% at 12% 4%, rgba(254, 254, 254, 0.95), transparent 68%),
+    radial-gradient(60% 45% at 88% 108%, rgba(166, 140, 109, 0.34), transparent 70%),
+    linear-gradient(174deg, #fdfbf6, #f5f0e6 46%, #e4dccd);
+  overflow: hidden;
+  transition: opacity 0.65s var(--ease), transform 0.9s var(--ease), visibility 0.65s;
+}
+
+.mrq-intro.is-leaving {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.mrq-intro-grain {
+  position: absolute;
+  inset: -180px;
+  opacity: 0.32;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.34'/%3E%3C/svg%3E");
+}
+
+.mrq-intro-frame {
+  position: absolute;
+  inset: clamp(14px, 2.1vw, 30px);
+  pointer-events: none;
+}
+
+.mrq-intro-frame span {
+  position: absolute;
+  background: linear-gradient(90deg, transparent, var(--m-gold), transparent);
+  opacity: 0.6;
+}
+
+.mrq-intro-frame-t,
+.mrq-intro-frame-b {
+  height: 1px;
+  left: 8%;
+  right: 8%;
+}
+.mrq-intro-frame-t { top: 0; }
+.mrq-intro-frame-b { bottom: 0; }
+
+.mrq-intro-frame-l,
+.mrq-intro-frame-r {
+  width: 1px;
+  top: 8%;
+  bottom: 8%;
+  background: linear-gradient(180deg, transparent, var(--m-gold), transparent) !important;
+}
+.mrq-intro-frame-l { left: 0; }
+.mrq-intro-frame-r { right: 0; }
+
+/* Header */
+.mrq-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  color: var(--m-earth);
+  background: rgba(254, 254, 254, 0.92);
+  border-bottom: 1px solid rgba(87, 83, 74, 0.12);
+  backdrop-filter: blur(18px) saturate(125%);
+}
+
+.mrq-header__progress {
+  height: 2px;
+  transform-origin: left;
+  background: var(--m-gold);
+}
+
+/* Virtual Tour Floating Pill */
+.mrq-vt-pill {
+  position: fixed;
+  right: 1.75rem;
+  bottom: 2rem;
+  z-index: 90;
+  transition: opacity 0.5s var(--ease), transform 0.6s var(--ease), visibility 0.5s;
+}

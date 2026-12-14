@@ -1,0 +1,398 @@
+@import "tailwindcss";
+
+:root {
+  --gillco-green: #0a4f3b;
+  --gillco-green-light: #1a6f53;
+  --gillco-gold: #c4a265;
+  --gillco-gold-bright: #d4af37;
+  --bg-primary: #ffffff;
+  --bg-secondary: #fafafa;
+  --bg-cream: #f8f6f2;
+  --bg-tertiary: #f0f0f0;
+  --text-primary: #0a0a0a;
+  --text-secondary: #4a4a4a;
+  --text-accent: #0a4f3b;
+  --border-subtle: rgba(0, 0, 0, 0.05);
+  --border-strong: rgba(0, 0, 0, 0.15);
+  --border-green: rgba(10, 79, 59, 0.3);
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  font-family: "Outfit", "Inter", sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-body {
+  font-family: "Outfit", "Inter", sans-serif;
+}
+
+/* Custom cursor */
+.v13-root {
+  cursor: none;
+}
+
+.v13-root *,
+.v13-root a,
+.v13-root button {
+  cursor: none !important;
+}
+
+.v13-root input,
+.v13-root select,
+.v13-root textarea {
+  cursor: auto !important;
+}
+
+@media (pointer: coarse) {
+  .v13-root,
+  .v13-root *,
+  .v13-root a,
+  .v13-root button {
+    cursor: auto !important;
+  }
+}
+
+/* Keyframes */
+@keyframes v13-scroll-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(6px);
+    opacity: 0.3;
+  }
+}
+
+.v13-scroll-bob {
+  animation: v13-scroll-bob 2s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes v13MarqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.v13-marquee {
+  animation: v13MarqueeScroll 60s linear infinite;
+  width: max-content;
+}
+
+.v13-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v13-marquee {
+    animation: none;
+  }
+}
+
+/* Hero Ken Burns cinematic animation */
+@keyframes heroCinema {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.08) translate3d(-1.5%, -1%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.hero-cinema-pan {
+  animation: heroCinema 22s ease-in-out infinite;
+}
+
+/* Layout & Typography Helpers */
+.section-container {
+  margin: 0 auto;
+  max-width: 1400px;
+  padding: 0 24px;
+}
+
+@media (min-width: 640px) {
+  .section-container {
+    padding: 0 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding: 0 48px;
+  }
+}
+
+.about-section {
+  background: var(--bg-primary);
+  padding: 120px 0;
+}
+
+.about-label {
+  color: var(--gillco-gold);
+  font-family: "Outfit", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  display: block;
+}
+
+.about-title {
+  color: var(--text-primary);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .about-title {
+    font-size: 3.75rem;
+  }
+}
+
+.about-text {
+  color: var(--text-secondary);
+  font-family: "Outfit", sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.milestone-counter {
+  border-top: 1px solid var(--border-green);
+  padding: 32px 0;
+}
+
+.milestone-number {
+  color: var(--text-primary);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 4rem;
+  font-weight: 300;
+  line-height: 1;
+}
+
+@media (min-width: 768px) {
+  .milestone-number {
+    font-size: 5rem;
+  }
+}
+
+.milestone-label {
+  color: var(--text-secondary);
+  font-family: "Outfit", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  margin-top: 8px;
+}
+
+.btn-primary {
+  align-items: center;
+  background: var(--gillco-green);
+  border: none;
+  color: #fff;
+  display: inline-flex;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  gap: 12px;
+  letter-spacing: 0.1em;
+  padding: 16px 32px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--gillco-green-light);
+}
+
+.btn-secondary {
+  align-items: center;
+  background: transparent;
+  border: 1px solid var(--gillco-green);
+  color: var(--gillco-green);
+  display: inline-flex;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  gap: 12px;
+  letter-spacing: 0.1em;
+  padding: 16px 32px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: var(--gillco-green);
+  color: #fff;
+}
+
+/* Footer */
+.footer {
+  background: #0a4f3b;
+  color: #fff;
+  padding: 80px 0 40px;
+}
+
+.footer-text {
+  color: rgba(255, 255, 255, 0.72);
+  font-family: "Outfit", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 300;
+  line-height: 1.8;
+  max-width: 350px;
+}
+
+.footer-title {
+  color: #fff;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.72);
+  display: block;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 300;
+  padding: 8px 0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--gillco-gold);
+}
+
+.footer-divider {
+  background: rgba(255, 255, 255, 0.18);
+  height: 1px;
+  margin: 40px 0;
+}
+
+.footer-bottom {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.footer-copyright {
+  color: rgba(255, 255, 255, 0.55);
+  font-family: "Outfit", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 300;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-chat {
+  align-items: center;
+  border-radius: 40px;
+  bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  display: flex;
+  position: fixed;
+  right: 24px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+.whatsapp-chat:hover {
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.24);
+  transform: translateY(-4px);
+}
+
+.whatsapp-icon {
+  align-items: center;
+  background: #25d366;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  flex-shrink: 0;
+  font-size: 26px;
+  height: 46px;
+  justify-content: center;
+  position: relative;
+  width: 46px;
+}
+
+.whatsapp-icon::before {
+  animation: waPulse 2s infinite;
+  background: rgba(37, 211, 102, 0.35);
+  border-radius: 50%;
+  content: "";
+  inset: -4px;
+  position: absolute;
+  z-index: -1;
+}
+
+@keyframes waPulse {
+  0% {
+    opacity: 0.8;
+    transform: scale(0.9);
+  }
+  70%,
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+@keyframes whatsappFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 80px 0;
+  }
+  .whatsapp-chat {
+    bottom: 16px;
+    right: 16px;
+  }
+}
