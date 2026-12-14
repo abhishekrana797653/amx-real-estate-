@@ -175,7 +175,7 @@ export function MeraquiPage() {
               to="/"
               className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.18em] text-[#6c665b] hover:text-[#885e24] transition-colors"
             >
-              <ArrowLeft size={14} /> Gillco Group
+              <ArrowLeft size={14} /> AMX Group
             </Link>
             <span className="hidden sm:block w-px h-6 bg-[#c69b57]/40" />
             <button
@@ -232,7 +232,7 @@ export function MeraquiPage() {
           <div className="lg:col-span-7">
             <div className="mrq-eyebrow flex items-center gap-4 mb-6">
               <span className="w-8 h-px bg-[#c69b57]" />
-              <span>A Gillco Project</span>
+              <span>An AMX Group Project</span>
             </div>
             <h1 className="mrq-display text-6xl sm:text-7xl lg:text-[7.5rem] text-[#885e24] leading-[0.94] mb-6">
               MERAQUI
