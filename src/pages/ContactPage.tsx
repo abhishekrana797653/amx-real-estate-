@@ -98,8 +98,8 @@ export function ContactPage() {
                       Head Office
                     </h4>
                     <p className="text-sm text-[#4A4A4A]">
-                      GILLCO DEVELOPERS AND BUILDERS PRIVATE LIMITED, SCO 53-54,
-                      Sector-127, Gillco Valley, Kharar, Mohali, Punjab 140301
+                      AMX Group Corporate Office, Sector 126, Mohali, Punjab
+                      140301
                     </p>
                   </div>
                 </div>
@@ -113,10 +113,10 @@ export function ContactPage() {
                       Telephone
                     </h4>
                     <a
-                      href="tel:+917529019797"
+                      href="tel:+910000000000"
                       className="text-sm text-[#4A4A4A] hover:text-[#0A4F3B]"
                     >
-                      +91 75290 19797
+                      +91 00000 00000
                     </a>
                   </div>
                 </div>
@@ -130,10 +130,10 @@ export function ContactPage() {
                       Email
                     </h4>
                     <a
-                      href="mailto:helpdesk@gillcogroup.com"
+                      href="mailto:contact@amxgroup.in"
                       className="text-sm text-[#4A4A4A] hover:text-[#0A4F3B]"
                     >
-                      helpdesk@gillcogroup.com
+                      contact@amxgroup.in
                     </a>
                   </div>
                 </div>
@@ -315,14 +315,16 @@ export function ContactPage() {
             </div>
           </div>
 
-          <div className="mt-16 h-[380px] border border-gray-200 overflow-hidden">
-            <iframe
-              title="Gillco Group Head Office Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3429.146907052943!2d76.6570703!3d30.7423747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390fef58b22a65dd%3A0x7796aaf1a413402d!2sGillco%20Group!5e0!3m2!1sen!2sin!4v1780648691309!5m2!1sen!2sin"
-              className="w-full h-full border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
+          <div className="mt-16 h-[380px] border border-gray-200 overflow-hidden bg-[#f8f6f2] flex items-center justify-center">
+            <div className="text-center px-6">
+              <MapPin size={32} className="text-[#C4A265] mx-auto mb-3" />
+              <p className="font-display text-2xl text-[#0A0A0A] mb-1">
+                AMX Group Head Office
+              </p>
+              <p className="text-sm text-[#4A4A4A]">
+                Sector 126, Mohali, Punjab 140301
+              </p>
+            </div>
           </div>
         </div>
       </section>

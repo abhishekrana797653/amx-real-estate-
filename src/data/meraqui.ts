@@ -25,13 +25,13 @@ export interface AmenityItem {
 }
 
 export const MERAQUI_INFO = {
-  developer: "Gillco",
+  developer: "AMX Group",
   tagline: "Majestic · Mesmerising · Marvellous",
-  address: "Sector 126, Airport Road, Mohali, Punjab 140301",
-  phone: "+91 75290 19797",
-  phoneHref: "+917529019797",
-  email: "info@gillcogroup.com",
-  rera: "RERA REGISTRATION NO. PBRERA-SAS81-PR1390-062026",
+  address: "AMX Group Project Site, Sector 126, Mohali, Punjab 140301",
+  phone: "+91 00000 00000",
+  phoneHref: "+910000000000",
+  email: "contact@amxgroup.in",
+  rera: "RERA REGISTRATION NO. AMX-RERA-DEMO-2026",
   disclaimer:
     "This site is purely conceptual and does not constitute a legally binding offer. All images are artist's impressions and not necessarily fully representative. Services, infrastructure, designs, amenities, site plans, layout plans, floor plans, areas, dimensions, specifications and elevations are tentative and subject to variation without notice until final completion, at the sole discretion of the competent statutory authorities or the company. Meraqui is a government approved group housing project.",
 };

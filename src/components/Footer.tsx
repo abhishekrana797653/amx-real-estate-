@@ -35,9 +35,8 @@ export function Footer() {
                   alt="Gillco Group"
                 />
                 <p className="footer-text mt-6">
-                  With over 25 years of excellence, Gillco Group stands as
-                  Punjab&apos;s leading luxury real estate developer. We Build
-                  Dreams.
+                  AMX Group — Curating landmark residential and commercial
+                  developments with modern architecture and enduring value.
                 </p>
               </div>
             </Reveal>
@@ -88,32 +87,26 @@ export function Footer() {
                       size={18}
                       className="text-[#C4A265] mt-1 flex-shrink-0"
                     />
-                    <a
-                      href="https://maps.google.com/?q=Gillco+Group+SCO+53-54+Sector-127+Gillco+Valley+Kharar+Mohali"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="footer-text !max-w-none hover:text-[#C4A265] transition-colors"
-                    >
-                      GILLCO DEVELOPERS AND BUILDERS PRIVATE LIMITED, SCO 53-54,
-                      Sector-127, Kharar, Mohali
-                    </a>
+                    <span className="footer-text !max-w-none">
+                      AMX Group Corporate Office, Sector 126, Mohali, Punjab
+                    </span>
                   </div>
                   <div className="flex items-center gap-3">
                     <Phone
                       size={18}
                       className="text-[#C4A265] flex-shrink-0"
                     />
-                    <a href="tel:+917529019797" className="footer-link !p-0">
-                      +91 75290 19797
+                    <a href="tel:+910000000000" className="footer-link !p-0">
+                      +91 00000 00000
                     </a>
                   </div>
                   <div className="flex items-center gap-3">
                     <Mail size={18} className="text-[#C4A265] flex-shrink-0" />
                     <a
-                      href="mailto:helpdesk@gillcogroup.com"
+                      href="mailto:contact@amxgroup.in"
                       className="footer-link !p-0"
                     >
-                      helpdesk@gillcogroup.com
+                      contact@amxgroup.in
                     </a>
                   </div>
                 </div>
@@ -125,26 +118,10 @@ export function Footer() {
 
           <div className="footer-bottom">
             <p className="footer-copyright">
-              © {new Date().getFullYear()} GILLCO DEVELOPERS AND BUILDERS PRIVATE
-              LIMITED. All Rights Reserved.
+              © {new Date().getFullYear()} AMX Group. All Rights Reserved.
             </p>
             <div className="flex gap-2">
-              <a
-                href="https://mindspan.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-copyright hover:text-[#C4A265] transition-colors"
-              >
-                Crafted By Mindspan &nbsp;|
-              </a>
-              <a
-                href="http://www.maxreach.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="footer-copyright hover:text-[#C4A265] transition-colors"
-              >
-                MaxReach
-              </a>
+              <span className="footer-copyright">AMX Real Estate</span>
             </div>
           </div>
         </div>

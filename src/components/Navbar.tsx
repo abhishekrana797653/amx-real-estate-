@@ -196,16 +196,16 @@ export function Navbar({ isHomePage = false }: { isHomePage?: boolean }) {
             }}
           >
             <a
-              href="tel:+917529019797"
+              href="tel:+910000000000"
               className="hover:text-[#0A4F3B] transition-colors"
             >
-              +91 75290 19797
+              +91 00000 00000
             </a>
             <a
-              href="mailto:helpdesk@gillcogroup.com"
+              href="mailto:contact@amxgroup.in"
               className="hover:text-[#0A4F3B] transition-colors"
             >
-              helpdesk@gillcogroup.com
+              contact@amxgroup.in
             </a>
           </div>
         </div>

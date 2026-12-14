@@ -49,7 +49,7 @@ export function SiteVisitModal({
       if (!res.ok) throw new Error("Failed");
       setSubmitted(true);
     } catch {
-      setError("Could not schedule right now. Please call +91 75290 19797.");
+      setError("Could not schedule right now. Please call +91 00000 00000.");
     } finally {
       setSubmitting(false);
     }
