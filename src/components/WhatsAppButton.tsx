@@ -1,10 +1,9 @@
 export function WhatsAppButton() {
   return (
     <a
-      href="https://wa.me/919517889797?text=Hi"
+      href="#"
+      onClick={(e) => e.preventDefault()}
       className="whatsapp-chat"
-      rel="noopener noreferrer"
-      target="_blank"
       aria-label="Chat on WhatsApp"
     >
       <div className="whatsapp-icon">

@@ -209,9 +209,9 @@ export function MeraquiPage() {
 
           <div className="hidden md:block text-right text-[11px] tracking-wider text-[#6c665b]">
             <span className="block text-[9px] uppercase tracking-[0.2em] text-[#885e24]">
-              Punjab RERA
+              RERA
             </span>
-            PBRERA-SAS81-PR1390-062026
+            AMX-RERA-DEMO-2026
           </div>
         </div>
         <div
